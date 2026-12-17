@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#07131f">
-  <meta name="description" content="《海岛生存·重建文明》是一款单人 3D 体素生存建造游戏。在荒岛采集、建造、自动化，凑齐 200 CU 算力，解开沉睡 3.6 年的谜团。">
+  <meta name="theme-color" content="#071a25">
+  <meta name="description" content="海岛生存 · 重建文明｜单人 3D 体素生存建造游戏。采集、建造、供能、探索。">
   <meta property="og:title" content="海岛生存 · 重建文明">
-  <meta property="og:description" content="在荒岛造芯片，重建文明。">
+  <meta property="og:description" content="单人 3D 体素生存建造游戏">
   <meta property="og:image" content="assets/cover-pc.jpg">
   <title>海岛生存 · 重建文明</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,78 +18,65 @@
   <div class="site-shell">
     <header class="site-header" data-header>
       <a class="brand" href="#top" aria-label="返回首页">
-        <span class="brand-mark" aria-hidden="true">HD<span>4</span></span>
-        <span class="brand-copy"><strong>海岛生存</strong><small>重建文明</small></span>
+        <span class="brand-mark" aria-hidden="true"><i></i><b></b><em></em></span>
+        <span class="brand-name">HD4 <small>海岛生存</small></span>
       </a>
       <nav class="nav" aria-label="主导航">
-        <a href="#about">游戏世界</a>
-        <a href="#systems">玩法系统</a>
-        <a href="#video">实机演示</a>
-        <a href="#status">开发进度</a>
+        <a href="#systems"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 14 6-10 3 6 7-1-7 11-3-6-6 1Z"/></svg>玩法</a>
+        <a href="#gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 3 3 3-4 5 6"/></svg>画面</a>
+        <a href="#video"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m10 9 5 3-5 3Z"/></svg>视频</a>
       </nav>
-      <a class="status-pill" href="#status"><span class="pulse"></span>正在开发</a>
-      <button class="menu-button" type="button" aria-label="打开导航" aria-expanded="false" data-menu-button><span></span><span></span></button>
+      <a class="dev-status" href="#status"><span></span>正在开发</a>
+      <button class="menu-button" type="button" aria-label="打开导航" aria-expanded="false" data-menu-button><i></i><i></i></button>
     </header>
 
     <main id="top">
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-art" role="img" aria-label="阳光下的海岛、自动化工坊和彩羽"></div>
-        <div class="hero-scanlines" aria-hidden="true"></div>
-        <div class="hero-content">
-          <p class="eyebrow"><span class="eyebrow-line"></span>单人 3D 体素生存建造</p>
-          <h1 id="hero-title">在荒岛造芯片，<br><em>重建文明。</em></h1>
-          <p class="hero-lede">从一座小小的海边工坊出发，收集资源、驯服电力、搭起自动化生产线。等你凑齐 <strong>200 CU</strong> 算力，彩羽会告诉你沉睡的 3.6 年里发生了什么。</p>
-          <div class="hero-actions">
-            <a class="button button-primary" href="#video">观看实机演示 <span>↗</span></a>
-            <a class="button button-ghost" href="#about">了解海岛计划</a>
-          </div>
-          <div class="hero-meta" aria-label="游戏信息">
-            <div><span class="meta-label">平台</span><strong>PC · Mobile</strong></div>
-            <div><span class="meta-label">视角</span><strong>第一人称 3D</strong></div>
-            <div><span class="meta-label">状态</span><strong class="meta-live">● 开发中</strong></div>
-          </div>
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span>HD4 / ISLAND LOG</div>
+          <h1 id="hero-title">海岛生存<br><strong>重建文明</strong></h1>
+          <div class="hero-tags"><span>PC</span><span>Mobile</span><span>单人</span><span>3D 体素</span></div>
+          <div class="hero-actions"><a class="button primary" href="#video">播放实机视频 <b>▶</b></a><a class="button quiet" href="#systems">查看玩法 <b>↓</b></a></div>
+          <div class="hero-readout"><div><b>200</b><small>CU 目标算力</small></div><div><b>3.6</b><small>年 / 离线时间</small></div><div><b>∞</b><small>座 / 待建海岛</small></div></div>
         </div>
-        <div class="hero-aside" aria-hidden="true">
-          <span class="aside-label">ISLAND LOG / 001</span>
-          <span class="aside-line"></span>
-          <span class="aside-copy">潮汐正常<br>电网待重启<br>文明待续</span>
+        <div class="hero-media">
+          <div class="media-top"><span class="rec"><i></i>LIVE CAPTURE</span><span>01 / 04</span></div>
+          <picture><source media="(max-width: 700px)" srcset="assets/gameplay-mobile.jpg"><img src="assets/gameplay-desktop.png" alt="海岛沙滩与休眠舱的游戏画面"></picture>
+          <div class="media-bottom"><span>BEACH / 09:06</span><span>WORLD 001</span></div>
         </div>
-        <a class="scroll-cue" href="#about" aria-label="向下浏览"><span>向下探索</span><i>↓</i></a>
+        <div class="hero-grid" aria-hidden="true"></div>
       </section>
 
-      <section class="intro section" id="about" aria-labelledby="about-title">
-        <div class="section-kicker">01 / 失落的海岸线</div>
-        <div class="intro-grid">
-          <div class="intro-heading"><h2 id="about-title">醒来之后，<br><span>岛屿等你接管。</span></h2></div>
-          <div class="intro-copy"><p>你从休眠舱醒来，身边只有一座断电的小岛和离线助手「彩羽」。本地备份被加密，旧文明只剩下散落的机器、潮湿的矿洞与一条没有终点的生产线。</p><p>把木屋变成工坊，把海水变成淡水，把阳光变成稳定的电力。每一次建造，都在为下一次发现铺路。</p><div class="quote">“如果还能点亮一盏灯，就说明文明还没有结束。”<span>— 彩羽 / 离线记录 03.6</span></div></div>
+      <section class="system-strip section" id="systems" aria-labelledby="systems-title">
+        <div class="section-head"><div><span class="section-index">01</span><h2 id="systems-title">四件事，<span>让岛活起来</span></h2></div><span class="section-code">CORE LOOP / 04</span></div>
+        <div class="system-grid">
+          <article class="system-card"><div class="system-icon gather"><svg viewBox="0 0 48 48"><path d="m11 35 23-23 9 9-23 23H9v-11Z"/><path d="m28 14 6 6M16 30l6 6"/></svg></div><div><span class="card-num">01</span><h3>采集</h3><p>木材 · 矿物 · 植物</p></div></article>
+          <article class="system-card"><div class="system-icon build"><svg viewBox="0 0 48 48"><path d="m24 7 16 9v18l-16 8-16-8V16l16-9Z"/><path d="M8 16l16 9 16-9M24 25v17"/></svg></div><div><span class="card-num">02</span><h3>建造</h3><p>方块 · 设施 · 住所</p></div></article>
+          <article class="system-card"><div class="system-icon power"><svg viewBox="0 0 48 48"><path d="M26 5 11 27h12l-2 16 16-23H25l1-15Z"/></svg></div><div><span class="card-num">03</span><h3>供能</h3><p>电网 · 管道 · 自动化</p></div></article>
+          <article class="system-card"><div class="system-icon explore"><svg viewBox="0 0 48 48"><circle cx="24" cy="24" r="17"/><path d="m31 17-4 10-10 4 4-10 10-4Z"/></svg></div><div><span class="card-num">04</span><h3>探索</h3><p>矿洞 · 终端 · 线索</p></div></article>
         </div>
-        <div class="stat-row"><div class="stat"><strong>3.6</strong><span>沉睡的年数</span></div><div class="stat"><strong>200<span class="unit"> CU</span></strong><span>解锁答案所需算力</span></div><div class="stat"><strong>8</strong><span>支持的界面语言</span></div><div class="stat"><strong>∞</strong><span>等待你的岛屿蓝图</span></div></div>
       </section>
 
-      <section class="systems section" id="systems" aria-labelledby="systems-title">
-        <div class="section-kicker">02 / 生存循环</div>
-        <div class="section-heading"><h2 id="systems-title">让每一份资源，<br><span>流向更远的明天。</span></h2><p>采集、建造、自动化、探索。四个动作，组成一座会呼吸的海岛。</p></div>
-        <div class="feature-grid">
-          <article class="feature-card feature-card-wide"><div class="feature-number">01</div><div class="feature-icon icon-leaf">✦</div><h3>从自然取材</h3><p>砍下第一棵树，种下第一片农田。植物会再生，海水可以净化，岛屿的每一处都藏着下一步的材料。</p><div class="card-tags"><span>采集</span><span>种植</span><span>烹饪</span></div></article>
-          <article class="feature-card"><div class="feature-number">02</div><div class="feature-icon icon-build">⌂</div><h3>搭起你的工坊</h3><p>用体素方块建造住所、仓库和生产空间，让每个角落都服务于你的生存计划。</p><div class="card-tags"><span>建造</span><span>装饰</span></div></article>
-          <article class="feature-card feature-card-accent"><div class="feature-number">03</div><div class="feature-icon icon-power">ϟ</div><h3>驯服电网</h3><p>从太阳能和风力开始，连接机器、管道与储能舱，打造无需值守的自动化生产线。</p><div class="card-tags"><span>电力</span><span>自动化</span></div></article>
-          <article class="feature-card feature-card-wide"><div class="feature-number">04</div><div class="feature-icon icon-signal">⌁</div><h3>追踪失落信号</h3><p>深入矿洞，修复终端，解析压缩数据库。彩羽的每一句提示，都可能指向那场改变世界的事故。</p><div class="card-tags"><span>探索</span><span>剧情</span><span>彩羽</span></div></article>
+      <section class="gallery section" id="gallery" aria-labelledby="gallery-title">
+        <div class="section-head"><div><span class="section-index">02</span><h2 id="gallery-title">岛上正在发生的事</h2></div><span class="section-code">FIELD NOTES / 03</span></div>
+        <div class="gallery-grid">
+          <figure class="shot shot-main"><img src="assets/field-scene.png" loading="lazy" alt="自动化农田与机械臂"><figcaption><b>农业机械臂</b><span>种植 / 灌溉 / 收获</span></figcaption></figure>
+          <figure class="shot shot-tall"><img src="assets/machine-ports.jpg" loading="lazy" alt="自动化机器与传送带"><figcaption><b>生产线</b><span>输入 → 处理 → 输出</span></figcaption></figure>
+          <figure class="shot shot-wide"><img src="assets/terminal-guide.png" loading="lazy" alt="彩羽终端界面"><figcaption><b>彩羽终端</b><span>任务 / 数据库 / 电网</span></figcaption></figure>
         </div>
       </section>
 
       <section class="video-section section" id="video" aria-labelledby="video-title">
-        <div class="video-top"><div><div class="section-kicker">03 / 现场记录</div><h2 id="video-title">海风、齿轮，<br><span>还有第一束电。</span></h2></div><p class="video-intro">这是岛屿重启后的第一份影像记录。戴上耳机，听见海水过滤器开始工作。</p></div>
-        <div class="video-frame"><video controls preload="metadata" poster="assets/cover-pc.jpg"><source src="assets/hd4-gameplay-updated.mp4" type="video/mp4">你的浏览器不支持视频播放。</video><div class="video-badge"><span class="record-dot"></span> LIVE LOG / HD4-GAMEPLAY</div><div class="video-caption">海岛生存 · 实机演示</div></div>
+        <div class="video-label"><span class="section-index">03</span><span>GAMEPLAY / 2026</span></div>
+        <div class="video-heading"><h2 id="video-title">第一束电，<br><span>已经亮了。</span></h2><div class="video-meta"><span>HD4-GAMEPLAY</span><span>PC + MOBILE</span><span>00:00 — 04:23</span></div></div>
+        <div class="video-frame"><video controls preload="metadata" poster="assets/gameplay-mobile.jpg"><source src="assets/hd4-gameplay-updated.mp4" type="video/mp4">你的浏览器不支持视频播放。</video><div class="video-corner top-left">REC <i></i></div><div class="video-corner bottom-right">ISLAND / 001</div></div>
       </section>
 
-      <section class="roadmap section" id="status" aria-labelledby="status-title">
-        <div class="roadmap-visual"><div class="radar"><span></span><i></i><b></b></div><div class="radar-label label-top">BUILD 0.4</div><div class="radar-label label-right">ONLINE</div><div class="radar-label label-bottom">SIGNAL 72%</div></div>
-        <div class="roadmap-copy"><div class="section-kicker">04 / 开发信号</div><h2 id="status-title">海岛正在<br><span>持续生长。</span></h2><p>《海岛生存·重建文明》仍在开发中。我们正在打磨探索、建造与终端剧情，让每一次回到岛上都能发现新的线索。</p><div class="progress-line"><div><span>当前开发阶段</span><strong>原型迭代</strong></div><div class="progress-track"><span></span></div></div><div class="status-note"><span class="status-dot"></span><div><strong>游戏暂未开放下载</strong><small>更多内容将在准备好时抵达海岸。</small></div></div></div>
+      <section class="status-section section" id="status" aria-labelledby="status-title">
+        <div class="status-panel"><div class="status-icon"><svg viewBox="0 0 48 48"><path d="M24 5v8M24 35v8M5 24h8M35 24h8M10.6 10.6l5.7 5.7M31.7 31.7l5.7 5.7M37.4 10.6l-5.7 5.7M16.3 31.7l-5.7 5.7"/><circle cx="24" cy="24" r="9"/></svg></div><div class="status-main"><span class="section-index">04 / STATUS</span><h2 id="status-title">正在开发</h2><p>下一次潮汐，带来更多岛屿内容。</p><div class="status-bar"><span></span></div><div class="status-detail"><b>原型迭代</b><span>BUILD 0.4</span><span>72%</span></div></div><div class="status-side"><span class="live-dot"></span><b>COMING SOON</b><small>暂未开放下载</small></div></div>
       </section>
-
-      <section class="closing section"><div class="closing-mark">HD<span>4</span></div><h2>岛的另一边，<br><em>见。</em></h2><p>带上好奇心，等下一次潮汐。</p><a href="#top" class="back-top">返回顶部 ↑</a></section>
     </main>
-    <footer class="site-footer"><div class="footer-brand">海岛生存 <span>·</span> 重建文明</div><div>单人 3D 体素生存建造</div><div class="footer-right">SowVillage-hd4 <span>© 2026</span></div></footer>
+    <footer class="site-footer"><span class="footer-mark">HD4</span><span>海岛生存 · 重建文明</span><span>SowVillage-hd4 / 2026</span></footer>
   </div>
   <script src="script.js"></script>
 </body>
